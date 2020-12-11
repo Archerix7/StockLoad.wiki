@@ -5,5 +5,6 @@ This short library provides a few functions to calculate the elements in a pile 
 
  
 ## Some background
-the 
+
+Stars and bars is a nice trick to calculate the number of possibilities to stack n piles consisting of m elements in sum.   
 
