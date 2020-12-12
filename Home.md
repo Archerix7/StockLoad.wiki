@@ -2,7 +2,7 @@
 
 ## Summary
 This short library provides a few functions to calculate the elements in a pile inspired by a method called stars and bars.
-Keywords: Combinatorics, Combinations, Stars and Bars, Pile, Stock 
+### Keywords: Combinatorics, Combinations, Stars and Bars, Pile, Stock 
  
 ## Some background
 
