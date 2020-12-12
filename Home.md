@@ -18,7 +18,7 @@ It turns out the binomial coefficient is a pretty good method solve that problem
 
 As we move the bars, we generate new combinations (AS depicted below).
 
-![Combinations](https://user-images.githubusercontent.com/17660793/101967134-c3febd00-3c1a-11eb-98b7-99a078f746b5.png)
+![Combinations](https://user-images.githubusercontent.com/17660793/101967851-aaf70b80-3c1c-11eb-88a1-14ba9513b85b.png)
 
 
 Knowing the positions of the bars only as well as the total number of elements we can calculate how many items a pile has.
