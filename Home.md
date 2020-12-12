@@ -1,7 +1,7 @@
 # Welcome to the StockLoad wiki!
 
 ## Summary
-This short library provides a few functions to calculate the elements in a pile based on a method called stars and bars.
+This short library provides a few functions to calculate the elements in a pile inspired by a method called stars and bars.
 
  
 ## Some background
